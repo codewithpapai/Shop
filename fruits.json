@@ -1,0 +1,5 @@
+[
+  { "name": "Apple", "price": 2.0 },
+  { "name": "Banana", "price": 1.5 },
+  { "name": "Mango", "price": 3.0 }
+]
